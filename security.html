@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AIFirewall - Security Model</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; color: #1f2937; background: #f8fafc; }
+    header { background: #0f172a; color: #fff; padding: 24px; }
+    nav a { color: #cbd5e1; margin-right: 14px; text-decoration: none; }
+    nav a:hover { color: #fff; }
+    main { max-width: 980px; margin: 0 auto; padding: 28px 20px 44px; }
+    .block { background: #fff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 16px; margin-bottom: 12px; }
+    ul { margin-top: 8px; }
+    footer { border-top: 1px solid #e2e8f0; padding: 18px 20px; color: #64748b; text-align: center; }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>AIFirewall</strong>
+    <nav>
+      <a href="./index.html">Home</a>
+      <a href="./features.html">Features</a>
+      <a href="./security.html">Security</a>
+      <a href="./use-cases.html">Use Cases</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Security Overview</h1>
+
+    <section class="block">
+      <h3>Default-Deny Decision Strategy</h3>
+      <p>
+        If no matching policy exists and no approval is received in time, AIFirewall applies
+        a deny effect by default.
+      </p>
+    </section>
+
+    <section class="block">
+      <h3>Strong Operator Verification</h3>
+      <ul>
+        <li>Passkey-based verification for sensitive allow paths in the web UI.</li>
+        <li>Signed Telegram bot requests using in-memory private keys.</li>
+        <li>Replay and tamper protections on signed API requests.</li>
+      </ul>
+    </section>
+
+    <section class="block">
+      <h3>Separation of Responsibilities</h3>
+      <p>
+        The firewall backend enforces policy, while clients (web UI and Telegram bot)
+        only submit reviewed decisions. This keeps control centralized and auditable.
+      </p>
+    </section>
+  </main>
+  <footer>
+    AIFirewall Security Introduction
+  </footer>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AIFirewall - Features</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; color: #1f2937; background: #f8fafc; }
+    header { background: #0f172a; color: #fff; padding: 24px; }
+    nav a { color: #cbd5e1; margin-right: 14px; text-decoration: none; }
+    nav a:hover { color: #fff; }
+    main { max-width: 980px; margin: 0 auto; padding: 28px 20px 44px; }
+    .item { background: #fff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 16px; margin-bottom: 12px; }
+    footer { border-top: 1px solid #e2e8f0; padding: 18px 20px; color: #64748b; text-align: center; }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>AIFirewall</strong>
+    <nav>
+      <a href="./index.html">Home</a>
+      <a href="./features.html">Features</a>
+      <a href="./security.html">Security</a>
+      <a href="./use-cases.html">Use Cases</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Core Features</h1>
+
+    <section class="item">
+      <h3>Approval Gate for High-Risk Actions</h3>
+      <p>
+        Intercept command execution and filesystem modifications before they happen.
+        Unknown actions become pending approvals with timeout handling.
+      </p>
+    </section>
+
+    <section class="item">
+      <h3>Flexible Policy Engine</h3>
+      <p>
+        Define allow and deny rules by action key patterns. Keep safe operations fast
+        while requiring approval only where risk is higher.
+      </p>
+    </section>
+
+    <section class="item">
+      <h3>Multi-Channel Decision Interface</h3>
+      <p>
+        Resolve approvals from the web dashboard or Telegram bot, with real-time state
+        updates over WebSocket.
+      </p>
+    </section>
+
+    <section class="item">
+      <h3>Persistent Runtime State</h3>
+      <p>
+        Rules, pending approvals, and Telegram configuration are persisted so restarts
+        do not lose your operational setup.
+      </p>
+    </section>
+  </main>
+  <footer>
+    AIFirewall Product Features
+  </footer>
+</body>
+</html>
